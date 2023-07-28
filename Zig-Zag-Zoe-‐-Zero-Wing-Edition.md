@@ -10,6 +10,8 @@ Tic Tac Toe is loved the world over ... by literally everyone ... and this versi
 - Any non-active users can observe the game running as a spectator
 - Has some extra features that can randomly appear, that you can configure
 
+![screenshot](https://github.com/zigster64/zig-zag-zoe/blob/main/src/images/zzz-screenshot.jpg)
+
 This special edition of Zig Zag Zoe is suitable for : 
 
 - Competitive high stakes commercial E-sports
