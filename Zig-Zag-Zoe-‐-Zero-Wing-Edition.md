@@ -2,7 +2,7 @@
 
 This is a traditional game of tic tac toe, with some enhancements.
 
-- You can run on a board up to 12 x 12
+- You can run on a board up to 15 x 12
 - You can set the number of squares in a row needed to win
 - You can have multiple players connected over the interwebz
 - Has some extra features that can randomly appear
