@@ -53,3 +53,8 @@ and when they click on an EMPTY square, then their piece is placed in that squar
 
 Be careful where you click, because you just might wipe out your own pieces.
 
+# Open Source
+
+The full source code is available here :
+
+https://github.com/zigster64/zig-zag-zoe
