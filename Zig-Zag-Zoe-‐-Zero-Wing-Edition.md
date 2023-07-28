@@ -1,4 +1,4 @@
-# Welcome to Zig Zag Zoe - Zero Wing edition
+# Welcome to Zig Zag Zoe
 
 This is a traditional game of tic tac toe, with some enhancements.
 
