@@ -53,7 +53,7 @@ Each player takes a turn, selecting an empty square to place their piece in.
 
 IF a player gets X in a row (where X == the number of squares needed to win), then they win, and everyone else loses !
 
-If a player wins, then all the base are belong to them.
+If a player wins, _then all the base are belong to them._
 
 ## Zero Wing Enabled
 
