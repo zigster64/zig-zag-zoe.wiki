@@ -2,7 +2,7 @@
 
 This is a traditional game of tic tac toe, with some enhancements.
 
-Tic Tac Toe is loved the world over ... by literally everyone ... and this version of Zig Zag Zoe is even better.
+Tic Tac Toe is loved the world over ... by literally everyone ... and this version of Zig Zag Zoe takes that universal adoration to the next level.
 
 - You can run on a board up to 15 x 12
 - You can set the number of squares in a row needed to win
