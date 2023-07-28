@@ -2,14 +2,20 @@
 
 This is a traditional game of tic tac toe, with some enhancements.
 
-Zig Zag Zoe is loved the world over, by everyone, and this version is suitable for both competitive high stakes E-sports, or for expensive corporate team building activities
+Zig Zag Zoe is loved the world over ... by literally everyone ... and this version is even better.
 
 - You can run on a board up to 15 x 12
 - You can set the number of squares in a row needed to win
-- You can have multiple players connected over the interwebz
+- You can have multiple players connected over the internet
 - Any non-active users can observe the game running as a spectator
-- Has some extra features that can randomly appear
+- Has some extra features that can randomly appear, that you can configure
 
+This special edition of Zig Zag Zoe is suitable for : 
+
+- Competitive high stakes commercial E-sports
+- Birthday parties
+- Expensive corporate team building activities
+- Formal occasions
 
 # GamePlay
 
