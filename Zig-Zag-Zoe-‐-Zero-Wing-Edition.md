@@ -45,7 +45,7 @@ If the clock ever gets down to 0, the game is terminated, and everyone loses.
 
 The reason for this is to allow the game to run on a public server, and not get stuck in some mode where its waiting for a player to do something, and everyone runs, freezing the game forever in that waiting state.
 
-After each turn, the clock is reduced by 1 second.  So ... after 12 turns for example, the countdown clock starts at 8 seconds.
+After each turn, the clock is reduced by 1 second.  So ... after 12 turns for example, the countdown clock starts at 18 seconds.
 
 This means that if the game is not won within 30 moves ... then everyone loses.
 
